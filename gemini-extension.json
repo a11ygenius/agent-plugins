@@ -1,0 +1,13 @@
+{
+  "name": "a11ygenius",
+  "version": "1.0.0",
+  "description": "Audit sites and HTML against WCAG criteria, verify fixes, and work live inside A11yGenius while you watch.",
+  "mcpServers": {
+    "a11ygenius": {
+      "httpUrl": "https://a11ygenius.com/api/mcp"
+    },
+    "a11ygenius-bridge": {
+      "httpUrl": "https://a11ygenius.com/api/bridge/mcp"
+    }
+  }
+}

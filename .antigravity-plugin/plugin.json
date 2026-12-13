@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "a11ygenius",
+  "version": "1.0.0",
+  "description": "Audit sites and HTML against WCAG criteria, verify fixes, and work live inside A11yGenius while you watch.",
+  "author": {
+    "name": "A11yGenius",
+    "url": "https://a11ygenius.com"
+  },
+  "homepage": "https://a11ygenius.com",
+  "repository": "https://github.com/a11ygenius/agent-plugins",
+  "license": "MIT"
+}

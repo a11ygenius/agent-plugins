@@ -1,0 +1,20 @@
+{
+  "name": "a11ygenius",
+  "interface": {
+    "displayName": "A11yGenius"
+  },
+  "plugins": [
+    {
+      "name": "a11ygenius",
+      "source": {
+        "source": "local",
+        "path": "./plugins/a11ygenius"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

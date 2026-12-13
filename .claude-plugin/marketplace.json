@@ -1,0 +1,17 @@
+{
+  "name": "a11ygenius",
+  "owner": {
+    "name": "A11yGenius",
+    "url": "https://a11ygenius.com"
+  },
+  "metadata": {
+    "description": "A11yGenius WCAG accessibility auditing and live browser bridge for your AI coding agent."
+  },
+  "plugins": [
+    {
+      "name": "a11ygenius",
+      "source": "./plugins/a11ygenius",
+      "description": "Audit sites and HTML against WCAG criteria, fix findings, verify resolutions, and work live inside A11yGenius while you watch."
+    }
+  ]
+}

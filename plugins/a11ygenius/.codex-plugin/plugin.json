@@ -1,0 +1,36 @@
+{
+  "name": "a11ygenius",
+  "version": "1.0.0",
+  "description": "Audit sites and HTML against WCAG criteria, fix findings, verify resolutions, and work live inside A11yGenius while you watch.",
+  "author": {
+    "name": "A11yGenius",
+    "url": "https://a11ygenius.com"
+  },
+  "homepage": "https://a11ygenius.com",
+  "repository": "https://github.com/a11ygenius/agent-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "A11yGenius",
+    "shortDescription": "WCAG auditing and live remediation with A11yGenius",
+    "longDescription": "Connect Codex to A11yGenius to run browser-based WCAG checks, inspect saved audit findings, verify fixes before shipping, and work live inside an open A11yGenius workspace while you watch.",
+    "developerName": "A11yGenius",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://a11ygenius.com",
+    "privacyPolicyURL": "https://a11ygenius.com/privacy",
+    "termsOfServiceURL": "https://a11ygenius.com/terms",
+    "brandColor": "#0623da",
+    "defaultPrompt": [
+      "Pull the open critical findings from my latest A11yGenius audit and help me fix them",
+      "Check color contrast for #4b5563 on #ffffff and suggest passing AA and AAA pairs",
+      "Connect to my open A11yGenius tab with the code I give you and walk through our audit"
+    ],
+    "smallIcon": "./assets/icon.png",
+    "largeIcon": "./assets/icon.png"
+  }
+}
