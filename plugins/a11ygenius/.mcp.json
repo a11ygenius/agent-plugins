@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "a11ygenius": {
+      "type": "http",
+      "url": "https://a11ygenius.com/api/mcp"
+    },
+    "a11ygenius-bridge": {
+      "type": "http",
+      "url": "https://a11ygenius.com/api/bridge/mcp"
+    }
+  }
+}
