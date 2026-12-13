@@ -1,7 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "a11ygenius",
-  "version": "1.0.1",
+  "version": "1.0.2",
+  "logo": "assets/icon.png",
   "description": "Audit sites and HTML against WCAG criteria, verify fixes, and work live inside A11yGenius while you watch.",
   "author": {
     "name": "A11yGenius",

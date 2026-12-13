@@ -3,7 +3,7 @@
     "a11ygenius": {
       "serverUrl": "https://a11ygenius.com/api/mcp"
     },
-    "a11ygenius-bridge": {
+    "bridge": {
       "serverUrl": "https://a11ygenius.com/api/bridge/mcp"
     }
   }
